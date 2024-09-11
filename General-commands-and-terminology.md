@@ -1,8 +1,8 @@
 
-* standard input / output
-	STDIN '0'
-	STDOUT '1'
-	STDERR '2'
+### standard input / output
+`	STDIN '0'`
+	`STDOUT '1'`
+	`STDERR '2'`
 	
 	Redirect STDOUT:  1>
 	Redirect STDERR:  2>
